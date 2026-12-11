@@ -33,3 +33,11 @@ public class Transacao {
 
     public Categoria getCategoria() { return categoria; }
     public void setCategoria(Categoria categoria) { this.categoria = categoria; }
+
+
+    // Imprime na tela formatado
+    @Override
+    public String toString() {
+        return "ID " + id + " | " + descricao + " | R$ " + valor + " | " + tipo + " | Categoria: " + categoria;
+    }
+}
