@@ -19,3 +19,13 @@ private void carregarDadosIniciais() {
         listaTransacoes.add(new Transacao("Lanche final de semana", 60.0, "DESPESA", Categoria.LAZER));
         listaTransacoes.add(new Transacao("Internet", 100.0, "DESPESA", Categoria.OUTROS));
     }
+
+    
+ public void salvar(Transacao t) {
+        listaTransacoes.add(t);
+    }
+
+    public List<Transacao> getLista() {
+        return listaTransacoes;
+    }
+
