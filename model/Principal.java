@@ -8,7 +8,7 @@ import java.util.Scanner;
 public class Principal {
     public static void main(String[] args) {
         Scanner leitor = new Scanner(System.in);
-        FinancasController controller = new FinancasController();
+        Financas controller = new Financas();
         int opcao = 0;
 
     
