@@ -7,3 +7,13 @@ public class Transacao {
     private double valor;
     private String tipo; // RECEITA ou DESPESA
     private Categoria categoria;
+
+     // Construtor
+    public Transacao(String descricao, double valor, String tipo, Categoria categoria) {
+        this.id = geradorId++;
+        this.descricao = descricao;
+        this.valor = valor;
+        this.tipo = tipo;
+        this.categoria = categoria;
+    }
+
