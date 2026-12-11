@@ -29,3 +29,10 @@ private void carregarDadosIniciais() {
         return listaTransacoes;
     }
 
+ public void relatorioPorCategoria() {
+        System.out.println("\n--- RELATORIO DE GASTOS ---");
+        
+        double totalAlimentacao = 0;
+        double totalTransporte = 0;
+        double totalLazer = 0;
+        double totalOutros = 0;
