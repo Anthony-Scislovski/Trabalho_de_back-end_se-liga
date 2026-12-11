@@ -3,7 +3,7 @@ package controller;
 import model.Categoria;
 import model.Transacao;
 
-public class FinancasController {
+public class Financas {
     private List<Transacao> listaTransacoes;
 
     public FinancasController() {
