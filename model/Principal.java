@@ -1,6 +1,6 @@
 package view;
 
-import controller.FinancasController;
+import controller.Financas;
 import model.Categoria;
 import model.Transacao;
 import java.util.Scanner;
