@@ -36,3 +36,19 @@ private void carregarDadosIniciais() {
         double totalTransporte = 0;
         double totalLazer = 0;
         double totalOutros = 0;
+
+        for (Transacao t : listaTransacoes) {
+            if (t.getTipo().equals("DESPESA")) {
+                if (t.getCategoria() == Categoria.ALIMENTACAO) {
+                    totalAlimentacao = totalAlimentacao + t.getValor();
+                } else if (t.getCategoria() == Categoria.TRANSPORTE) {
+                    totalTransporte = totalTransporte + t.getValor();
+                } else if (t.getCategoria() == Categoria.LAZER) {
+                    totalLazer = totalLazer + t.getValor();
+                } else if (t.getCategoria() == Categoria.OUTROS) {
+                    totalOutros = totalOutros + t.getValor();
+                }
+            }
+        }
+
+    
