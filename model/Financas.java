@@ -52,3 +52,9 @@ private void carregarDadosIniciais() {
         }
 
     
+   System.out.println("Alimentacao: R$ " + totalAlimentacao);
+        System.out.println("Transporte: R$ " + totalTransporte);
+        System.out.println("Lazer: R$ " + totalLazer);
+        System.out.println("Outros: R$ " + totalOutros);
+    }
+}
