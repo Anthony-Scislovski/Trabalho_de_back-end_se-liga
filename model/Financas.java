@@ -11,3 +11,11 @@ public class FinancasController {
         // chama a carga inicial exigida na atividade
         carregarDadosIniciais();
     }
+
+private void carregarDadosIniciais() {
+        listaTransacoes.add(new Transacao("Salario estagio", 1200.0, "RECEITA", Categoria.SALARIO));
+        listaTransacoes.add(new Transacao("Mercado", 300.0, "DESPESA", Categoria.ALIMENTACAO));
+        listaTransacoes.add(new Transacao("Onibus", 45.0, "DESPESA", Categoria.TRANSPORTE));
+        listaTransacoes.add(new Transacao("Lanche final de semana", 60.0, "DESPESA", Categoria.LAZER));
+        listaTransacoes.add(new Transacao("Internet", 100.0, "DESPESA", Categoria.OUTROS));
+    }
